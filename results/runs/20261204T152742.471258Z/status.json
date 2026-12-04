@@ -1,0 +1,6 @@
+{
+  "completed_trials": 9,
+  "error_type": "RuntimeError",
+  "scheduled_trials": 12,
+  "state": "failed"
+}

@@ -55,8 +55,12 @@ def compose(cpu, split, database_mode="direct"):
         AUTHENTIK_SERVER_CPU_LIMIT=format(cpu * split, ".8f"),
         AUTHENTIK_WORKER_CPU_LIMIT=format(cpu * (1 - split), ".8f"),
     )
-    env.setdefault("FASTID_GUNICORN_WORKERS", str(cpu * 2))
+    # Four async workers keep the 2,000-connection ramp responsive without
+    # multiplying event loops and per-worker resource pools with CPU budget.
+    env.setdefault("FASTID_GUNICORN_WORKERS", "4")
     args = ["docker", "compose", "-f", "docker-compose.yml"]
+    if env.get("BENCHMARK_DIAGNOSTICS") == "1":
+        args += ["-f", "docker-compose.diagnostics.yml"]
     if database_mode == "session":
         args += ["-f", "docker-compose.session.yml", "--profile", "session"]
     elif database_mode != "direct":
@@ -249,6 +253,7 @@ def metadata(args, env, config):
                 "image_reference": container["Config"]["Image"],
                 "image_id": container["Image"],
                 "nano_cpus": host["NanoCpus"],
+                "cpuset_cpus": host.get("CpusetCpus", ""),
                 "memory": host["Memory"],
                 "oom_killed": state.get("OOMKilled", False),
                 "restart_count": container.get("RestartCount", 0),
@@ -264,6 +269,13 @@ def metadata(args, env, config):
                 if key
                 in {
                     "FASTID_GUNICORN_WORKERS",
+                    "FASTID_UVICORN_LOOP",
+                    "FASTID_GUNICORN_WORKER_CLASS",
+                    "FASTID_GUNICORN_APP",
+                    "FASTID_GUNICORN_MAX_REQUESTS",
+                    "FASTID_GUNICORN_KEEP_ALIVE",
+                    "FASTID_GUNICORN_BACKLOG",
+                    "FASTID_GUNICORN_TIMEOUT",
                     "FASTID_DB_POOL_SIZE",
                     "FASTID_REDIS_POOL_SIZE",
                     "FASTID_JWT_ALGORITHM",
@@ -480,6 +492,19 @@ def measurement(args, env, trial, options, directory):
                 process.terminate()
 
 
+def enforce_clean_fastid(trial, row, phase):
+    if trial["system"] != "fastid":
+        return
+    warmup_failures = phase["warmup_failures"]
+    measured_failures = row["failures"]
+    if warmup_failures > 0 or measured_failures > 0:
+        message = (
+            "FastID zero-failure guard stopped the study: "
+            f"warmup={warmup_failures}, measurement={measured_failures}; trial artifacts have been saved"
+        )
+        raise RuntimeError(message)
+
+
 def arguments():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--database-mode", choices=["direct", "session"], default="direct")
@@ -507,6 +532,11 @@ def arguments():
         help="Authentik server fractions; e.g. 0.5 0.75 0.9 for sensitivity analysis",
     )
     parser.add_argument("--preflight-only", action="store_true")
+    parser.add_argument(
+        "--require-fastid-zero-failures",
+        action="store_true",
+        help="Stop after saving a FastID trial with any warmup or measurement failures",
+    )
     parser.add_argument("--dry-run", action="store_true", help="Show schedule without Docker or network changes")
     options = parser.parse_args()
     if (
@@ -579,6 +609,9 @@ def main():  # noqa: PLR0912, PLR0915 -- Sequential setup, preflight, trials, an
                     for path in [
                         ROOT / "docker-compose.yml",
                         ROOT / "docker-compose.session.yml",
+                        ROOT / "docker-compose.diagnostics.yml",
+                        ROOT / "scripts/request_probe.py",
+                        ROOT / "scripts/probe_workers.py",
                         ROOT / "uv.lock",
                         *sorted((ROOT / "cpu_env").glob(".env.cpu*")),
                         *sorted((ROOT / "fastid_benchmark").glob("*.py")),
@@ -674,6 +707,8 @@ def main():  # noqa: PLR0912, PLR0915 -- Sequential setup, preflight, trials, an
                 write_json(directory / "deployment_after.json", after)
                 write_json(session / "trials.json", rows)
                 write_json(session / "summary.json", summarize(rows))
+                if options.require_fastid_zero_failures:
+                    enforce_clean_fastid(trial, row, phase)
             write_json(session / "status.json", {"state": "complete", "completed_trials": len(rows)})
         except BaseException as error:
             write_json(

@@ -106,11 +106,18 @@ class ComparisonTests(unittest.TestCase):
 
 
 class ResolvedConfigTests(unittest.TestCase):
-    def test_fastid_worker_default_uses_two_workers_per_cpu_budget(self):
+    def test_fastid_worker_default_keeps_four_acceptors_for_one_cpu_ramp(self):
         with patch.dict("os.environ", {}, clear=True):
-            _, env = compose(4, 0.75)
+            _, env = compose(1, 0.75)
 
-        self.assertEqual(env["FASTID_GUNICORN_WORKERS"], "8")
+        self.assertEqual(env["FASTID_GUNICORN_WORKERS"], "4")
+
+    def test_fastid_uses_four_workers_to_bound_per_worker_resources(self):
+        for cpu in (1, 4, 8):
+            with self.subTest(cpu=cpu), patch.dict("os.environ", {}, clear=True):
+                _, env = compose(cpu, 0.75)
+
+            self.assertEqual(env["FASTID_GUNICORN_WORKERS"], "4")
 
     def test_fastid_service_start_rebuilds_local_prod_image(self):
         command = service_start_command(["docker", "compose"], "fastid")

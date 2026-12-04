@@ -203,6 +203,20 @@ class LocustPhaseTests(unittest.TestCase):
                     )
                     self.assertEqual(result.returncode, 0, result.stderr)
                     timing = json.loads(phase.read_text())
+                    self.assertIn("warmup_errors", timing)
+                    warmup_errors = timing["warmup_errors"]
+                    self.assertEqual(
+                        sum(error["occurrences"] for error in warmup_errors), timing["warmup_failures"]
+                    )
+                    serialized_errors = json.dumps(warmup_errors)
+                    self.assertNotIn("fixture-secret", serialized_errors)
+                    self.assertNotIn(f"127.0.0.1:{server.server_port}", serialized_errors)
+                    if endpoint == "token":
+                        self.assertEqual(warmup_errors, [])
+                    else:
+                        self.assertGreater(timing["warmup_failures"], 0)
+                        expected_error = "ReadTimeout" if endpoint == "slow" else "Invalid JSON token response"
+                        self.assertIn(expected_error, serialized_errors)
                     self.assertGreaterEqual(timing["measurement_end"] - timing["measurement_start"], 2)
                     with Path(str(prefix) + "_stats.csv").open() as source:
                         total = next(row for row in csv.DictReader(source) if row["Name"] == "Aggregated")

@@ -58,6 +58,7 @@ def initialize(environment, **_kwargs):
                 "warmup_failures": environment.stats.total.num_failures,
                 "warmup_requests": environment.stats.total.num_requests,
                 "warmup_successes": environment.stats.total.num_requests - environment.stats.total.num_failures,
+                "warmup_errors": list(environment.stats.serialize_errors().values()),
                 "users": user_count,
                 "mode": options.workload_mode,
             }

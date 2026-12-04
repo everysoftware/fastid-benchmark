@@ -1,0 +1,14 @@
+cohort,role,system,cpu,users,n_observed,n_eligible,n_expected,quality_flags,exclusion_reasons
+hs256-direct-saturation-2000-uvloop,control,authentik,1.0,2000,3,0,1,invalid_or_missing_counts;missing_aggregated_stats;missing_deployment;missing_deployment_after;missing_measurement_bounds;missing_resources;missing_token,FastID при 2 workers получил 151 ReadTimeout в прогреве; диагностическая конфигурация
+hs256-direct-saturation-2000-uvloop,control,fastid,1.0,2000,3,0,1,invalid_or_missing_counts;missing_aggregated_stats;missing_deployment;missing_deployment_after;missing_measurement_bounds;missing_resources;missing_token,FastID при 2 workers получил 151 ReadTimeout в прогреве; диагностическая конфигурация
+hs256-direct-saturation-2000-uvloop,control,fastid,8.0,2000,1,0,1,,FastID при 16 workers получил 191 warmup и 86 measurement ReadTimeout; диагностический запуск
+hs256-direct-saturation-2000-uvloop,control,keycloak,1.0,2000,3,0,1,invalid_or_missing_counts;missing_aggregated_stats;missing_deployment;missing_deployment_after;missing_measurement_bounds;missing_resources;missing_token,FastID при 2 workers получил 151 ReadTimeout в прогреве; диагностическая конфигурация
+hs256-direct-saturation-2000-uvloop,main,authentik,1.0,2000,3,3,3,,
+hs256-direct-saturation-2000-uvloop,main,authentik,4.0,2000,2,0,3,memory:authentik-server;memory:authentik-server;shared_cpu:postgresql,
+hs256-direct-saturation-2000-uvloop,main,authentik,8.0,2000,2,0,3,invalid_or_missing_counts;missing_aggregated_stats;missing_deployment;missing_deployment_after;missing_measurement_bounds;missing_resources;missing_token;memory:authentik-server;shared_cpu:postgresql,
+hs256-direct-saturation-2000-uvloop,main,fastid,1.0,2000,3,3,3,,
+hs256-direct-saturation-2000-uvloop,main,fastid,4.0,2000,2,2,3,,
+hs256-direct-saturation-2000-uvloop,main,fastid,8.0,2000,4,2,3,fastid_errors_rejected;invalid_or_missing_counts;missing_aggregated_stats;missing_deployment;missing_deployment_after;missing_measurement_bounds;missing_resources;missing_token,
+hs256-direct-saturation-2000-uvloop,main,keycloak,1.0,2000,3,3,3,,
+hs256-direct-saturation-2000-uvloop,main,keycloak,4.0,2000,2,2,3,,
+hs256-direct-saturation-2000-uvloop,main,keycloak,8.0,2000,2,1,3,invalid_or_missing_counts;missing_aggregated_stats;missing_deployment;missing_deployment_after;missing_measurement_bounds;missing_resources;missing_token,

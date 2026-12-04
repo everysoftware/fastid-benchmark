@@ -122,13 +122,14 @@ same number of Locust workers as its IAM CPU budget (`--cpus 1 2 4` uses 1, 2, t
 Resource samples record total Locust CPU and the busiest individual process so
 generator saturation remains visible.
 
-For benchmark runs, FastID defaults to two Gunicorn workers per allocated CPU
-while preserving its CPU quota (`CPU=4` starts 8 workers). In a CPU=4 saturation
-control, this reduced `ReadTimeout` failures from 1,170 to 1 with no load-generator
-saturation flag. The Locust request deadline defaults to 10 seconds; a
-`ReadTimeout` means a response exceeded that deadline, not that FastID returned
-an application error. Set `FASTID_GUNICORN_WORKERS` or `--request-timeout` to
-override these settings for a separate tuning run.
+For benchmark runs, FastID defaults to four Gunicorn workers at every tested CPU
+budget. With 2,000 users and the same 10-second client deadline, CPU=1 runs with 1
+and 2 workers had 304 and 151 `ReadTimeout` failures; CPU=8 runs with 8 and 16 workers
+had 6 and 277 failures. Two CPU=8 validation runs with four workers had zero errors
+across warmup and measurement. The measurements support four workers for this
+benchmark host and workload; they do not prove which internal request stage caused
+the delays or establish a universal production setting. Set `FASTID_GUNICORN_WORKERS`
+or `--request-timeout` to override these settings for a separate tuning run.
 
 `SIGNING_PROFILE=hs256` is the default and requires HS256 from all systems.
 `SIGNING_PROFILE=native` does not require matching algorithms; `SIGNING_PROFILE=rs256` requires RS256 and
@@ -248,8 +249,25 @@ make check
 uv run ruff check fastid_benchmark tests
 ```
 
-The older `analyzer/` reads historical `results/cpu_*` only. Use the new session's
-summary for repeated trials; the legacy plots do not aggregate these new runs.
+The report analyzer reads an explicit study manifest and derives figures from raw
+session CSV/JSON/JSONL files. It does not substitute estimated RAM or reconstruct
+request distributions from aggregate percentiles.
+
+```sh
+# Sequential study: FastID, Keycloak, Authentik; CPU 1 (3 repeats), 4/8 (2 repeats).
+# Four FastID workers and uvloop; zero-failure guard stops on any FastID timeout/error.
+# About one hour of load plus startup/preflight overhead on the reference host.
+sh scripts/run-study.sh
+
+# Reproduce the committed report figures without running Docker.
+uv run python -m analyzer.main --manifest results/studies/2026-12-04/manifest.json --output results/studies/2026-12-04/analyzed
+```
+
+See [the performance report](REPORT.md) for measured results, resource accounting,
+limitations and provenance. Results cover warmed `client_credentials` token issuance
+on the recorded local host, not a general IAM feature or security ranking.
+The historical plotting helpers remain available in `analyzer/` for old datasets;
+they are not used in the current report.
 
 ## FastID benchmark image
 

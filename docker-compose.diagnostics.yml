@@ -1,0 +1,9 @@
+# Optional instrumentation for diagnostic cohorts only.
+services:
+  fastid-server:
+    environment:
+      FASTID_GUNICORN_APP: benchmark_request_probe:app
+      FASTID_GUNICORN_WORKER_CLASS: ${BENCHMARK_WORKER_CLASS:-fastid.core.workers.MyUvicornWorker}
+    volumes:
+      - ./scripts/request_probe.py:/opt/fastid/benchmark_request_probe.py:ro
+      - ./scripts/probe_workers.py:/opt/fastid/benchmark_probe_workers.py:ro
