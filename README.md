@@ -122,14 +122,11 @@ same number of Locust workers as its IAM CPU budget (`--cpus 1 2 4` uses 1, 2, t
 Resource samples record total Locust CPU and the busiest individual process so
 generator saturation remains visible.
 
-For benchmark runs, FastID defaults to four Gunicorn workers at every tested CPU
-budget. With 2,000 users and the same 10-second client deadline, CPU=1 runs with 1
-and 2 workers had 304 and 151 `ReadTimeout` failures; CPU=8 runs with 8 and 16 workers
-had 6 and 277 failures. Two CPU=8 validation runs with four workers had zero errors
-across warmup and measurement. The measurements support four workers for this
-benchmark host and workload; they do not prove which internal request stage caused
-the delays or establish a universal production setting. Set `FASTID_GUNICORN_WORKERS`
-or `--request-timeout` to override these settings for a separate tuning run.
+For benchmark runs, FastID always uses `workers = CPU quota`; the runner enforces
+this even if the shell exports a different `FASTID_GUNICORN_WORKERS`. CPU=1 with one
+worker recorded 304 `ReadTimeout` failures; CPU=8 with eight workers recorded 6
+warmup timeouts. Results from other worker counts are configuration diagnostics and
+are excluded from the comparison.
 
 `SIGNING_PROFILE=hs256` is the default and requires HS256 from all systems.
 `SIGNING_PROFILE=native` does not require matching algorithms; `SIGNING_PROFILE=rs256` requires RS256 and
@@ -255,7 +252,7 @@ request distributions from aggregate percentiles.
 
 ```sh
 # Sequential study: FastID, Keycloak, Authentik; CPU 1 (3 repeats), 4/8 (2 repeats).
-# Four FastID workers and uvloop; zero-failure guard stops on any FastID timeout/error.
+# FastID workers equal the CPU quota; uvloop; zero-failure guard stops on any FastID error.
 # About one hour of load plus startup/preflight overhead on the reference host.
 sh scripts/run-study.sh
 

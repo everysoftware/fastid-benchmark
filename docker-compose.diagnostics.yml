@@ -2,8 +2,8 @@
 services:
   fastid-server:
     environment:
-      FASTID_GUNICORN_APP: benchmark_request_probe:app
-      FASTID_GUNICORN_WORKER_CLASS: ${BENCHMARK_WORKER_CLASS:-fastid.core.workers.MyUvicornWorker}
+      FASTID_GUNICORN_WORKER_CLASS: benchmark_probe_workers.ProfiledUvicornWorker
+      FASTID_PROFILE_DIR: /tmp/benchmark-profiles
     volumes:
-      - ./scripts/request_probe.py:/opt/fastid/benchmark_request_probe.py:ro
       - ./scripts/probe_workers.py:/opt/fastid/benchmark_probe_workers.py:ro
+      - ./results/studies/2026-12-04/profiles:/tmp/benchmark-profiles

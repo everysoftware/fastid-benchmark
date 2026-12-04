@@ -92,7 +92,7 @@ class StudyTests(unittest.TestCase):
         self.write(trial / "phase.json", {"measurement_start": 10, "measurement_end": 30, "users": 2000})
         deployment = {
             "containers": [{"service": "fastid-server", "name": "fastid-server", "image_id": image}],
-            "tuning": {"fastid-server": {"workers": 2}},
+            "tuning": {"fastid-server": {"FASTID_GUNICORN_WORKERS": str(cpu)}},
         }
         self.write(trial / "deployment.json", deployment)
         self.write(trial / "deployment_after.json", deployment)
@@ -172,6 +172,19 @@ class StudyTests(unittest.TestCase):
         self.assertTrue(trials["quality_flags"].str.contains("fastid_errors_rejected").all())
         self.assertTrue(summary.empty)
         self.assertEqual(len(trials), 2)
+
+    def test_fastid_main_rejects_worker_count_that_differs_from_cpu_quota(self):
+        entry = self.fixture(cpu=1)
+        trial = self.root / entry["session_path"] / "001_fastid_cpu1_r1"
+        for name in ("deployment.json", "deployment_after.json"):
+            path = trial / name
+            data = json.loads(path.read_text())
+            data["tuning"]["fastid-server"]["FASTID_GUNICORN_WORKERS"] = "4"
+            self.write(path, data)
+        trials, summary, _, _ = self.run_study([entry])
+        self.assertIn("fastid_workers_not_equal_cpu", trials.iloc[0]["quality_flags"])
+        self.assertFalse(trials.iloc[0]["analysis_eligible"])
+        self.assertTrue(summary.empty)
 
     def test_missing_postflight_is_informational(self):
         entry = self.fixture()

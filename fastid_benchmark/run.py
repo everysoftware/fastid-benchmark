@@ -55,9 +55,8 @@ def compose(cpu, split, database_mode="direct"):
         AUTHENTIK_SERVER_CPU_LIMIT=format(cpu * split, ".8f"),
         AUTHENTIK_WORKER_CPU_LIMIT=format(cpu * (1 - split), ".8f"),
     )
-    # Four async workers keep the 2,000-connection ramp responsive without
-    # multiplying event loops and per-worker resource pools with CPU budget.
-    env.setdefault("FASTID_GUNICORN_WORKERS", "4")
+    # The comparison protocol fixes server workers to the IAM CPU quota.
+    env["FASTID_GUNICORN_WORKERS"] = str(cpu)
     args = ["docker", "compose", "-f", "docker-compose.yml"]
     if env.get("BENCHMARK_DIAGNOSTICS") == "1":
         args += ["-f", "docker-compose.diagnostics.yml"]
@@ -276,6 +275,7 @@ def metadata(args, env, config):
                     "FASTID_GUNICORN_KEEP_ALIVE",
                     "FASTID_GUNICORN_BACKLOG",
                     "FASTID_GUNICORN_TIMEOUT",
+                    "FASTID_PROFILE_DIR",
                     "FASTID_DB_POOL_SIZE",
                     "FASTID_REDIS_POOL_SIZE",
                     "FASTID_JWT_ALGORITHM",

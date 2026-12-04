@@ -19,6 +19,8 @@ class ProbeWorkerTests(unittest.TestCase):
             spec.loader.exec_module(module)
         self.assertTrue(issubclass(module.AsyncioProbeWorker, FixtureWorker))
         self.assertTrue(issubclass(module.H11ProbeWorker, FixtureWorker))
+        self.assertTrue(issubclass(module.ProfiledUvicornWorker, FixtureWorker))
+        self.assertEqual(module.ProfiledUvicornWorker.PROFILE_INTERVAL_SECONDS, 0.1)
         self.assertEqual(
             module.AsyncioProbeWorker.CONFIG_KWARGS,
             {"loop": "asyncio", "http": "httptools", "lifespan": "on", "timeout_keep_alive": 77},

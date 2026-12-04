@@ -20,7 +20,9 @@ class H11ProbeWorker(MyUvicornWorker):
 
 
 class ProfiledUvicornWorker(MyUvicornWorker):
-    """Low-overhead Python stack sampler for an isolated diagnostic run."""
+    """Low-frequency Python stack sampler for an isolated diagnostic run."""
+
+    PROFILE_INTERVAL_SECONDS = 0.1
 
     def load_wsgi(self):
         # Import FastID before _serve() applies its access-log setting.  The
@@ -40,7 +42,7 @@ class ProfiledUvicornWorker(MyUvicornWorker):
     def _sample_stacks(self) -> None:
         main_thread_id = threading.main_thread().ident
         next_write = time.monotonic() + 10
-        while not self._profile_stop.wait(0.01):
+        while not self._profile_stop.wait(self.PROFILE_INTERVAL_SECONDS):
             frame = sys._current_frames().get(main_thread_id)
             if frame is not None:
                 stack = []
@@ -55,7 +57,9 @@ class ProfiledUvicornWorker(MyUvicornWorker):
         self._write_profile()
 
     def _write_profile(self) -> None:
-        output = Path(f"/tmp/benchmark-profile-{os.getpid()}.json")
+        output_dir = Path(os.getenv("FASTID_PROFILE_DIR", "/tmp"))
+        output_dir.mkdir(parents=True, exist_ok=True)
+        output = output_dir / f"benchmark-profile-{os.getpid()}.json"
         output.write_text(json.dumps({"samples": sum(self._profile_samples.values()), "stacks": [
             {"count": count, "frames": frames}
             for frames, count in self._profile_samples.most_common()

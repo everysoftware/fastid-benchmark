@@ -367,13 +367,19 @@ def read_trial(entry, session_path, session, status, info, directory, index):
     if success is None:
         flags.append("invalid_or_missing_counts")
     system = info.get("system", "unknown")
+    cpu = number(info.get("cpu"))
+    if system == "fastid" and entry["role"] == "main" and cpu is not None:
+        configured_workers = number(
+            deployment.get("tuning", {}).get("fastid-server", {}).get("FASTID_GUNICORN_WORKERS")
+        )
+        if configured_workers is None or configured_workers != cpu:
+            flags.append("fastid_workers_not_equal_cpu")
     if (
         system == "fastid"
         and entry["role"] == "main"
         and ((failures is not None and failures > 0) or (number(phase.get("warmup_failures")) or 0) > 0)
     ):
         flags.append("fastid_errors_rejected")
-    cpu = number(info.get("cpu"))
     row = {
         "session_path": entry["session_path"],
         "trial_path": str(base.relative_to(session_path.parent.parent.parent)),
@@ -490,7 +496,10 @@ def comparability(trials):
         # A failed FastID run is retained as a rejected observation, but its
         # deliberately changed worker configuration must not invalidate clean
         # repeats made after that diagnostic.
-        comparable = group[~group["quality_flags"].str.contains("fastid_errors_rejected", na=False)]
+        invalid_fastid_trial = group["quality_flags"].str.contains(
+            "fastid_errors_rejected|fastid_workers_not_equal_cpu", na=False
+        )
+        comparable = group[~invalid_fastid_trial]
         for _, point in comparable.groupby("cpu", dropna=False):
             if point.loc[~point["images"].isin(["{}", "null"]), "images"].nunique() > 1:
                 for i in point.index:

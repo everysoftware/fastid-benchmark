@@ -5,7 +5,7 @@ study=results/studies/2026-12-04
 mkdir -p "$study"
 for cpu in 1; do
     result=0
-    FASTID_GUNICORN_WORKERS=4 FASTID_UVICORN_LOOP=uvloop \
+    FASTID_UVICORN_LOOP=uvloop \
         uv run python -m fastid_benchmark.run \
         --systems fastid keycloak authentik --cpus "$cpu" \
         --mode saturation --users 2000 --ramp 100 --warmup 120 --duration 60 \
