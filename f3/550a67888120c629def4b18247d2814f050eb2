@@ -1,0 +1,570 @@
+tests/test_clean_fastid.py
+  s_ac81191cbb5152::t_9b13edd59915ff 2,8-13
+  s_ac81191cbb5152::t_8116c80b68297e 1,3-7,14-28
+docker-compose.diagnostics.yml
+  s_ac81191cbb5152::t_428ceadf308e83 1-5,7-8
+  s_ac81191cbb5152::t_276ed03e1ea94d 6,9
+results/studies/2026-12-04/analyzed/trials.csv
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 2-10,32
+  s_ac81191cbb5152::t_c7890370f1c4fe 11-31,33-34
+  s_ac81191cbb5152::t_c8bd88530fc089 1
+scripts/update_study_manifest.py
+  s_ac81191cbb5152::t_d0606675c529f8 1
+  s_ac81191cbb5152::t_162d624af39430 2-87
+analyzer/study_plots.py
+  s_ac81191cbb5152::t_f6a8f86397896d 2-8,12-15,17-20,22-25,27-31,35,37,42,48-49,52,54-59,65-66,70-72,76,78-83,90,96,102,110-111,120-121,125-131,134-138,140-141,147-149,156,158,162,170,174,177-178,209-210,224-226,230-231,233,237-239,241
+  s_ac81191cbb5152::t_344a7ce26e19a4 21
+  s_ac81191cbb5152::t_91fa70bfcf41dc 179-208,232
+  s_ac81191cbb5152::t_8ecff20766bfbf 9,11
+  s_ac81191cbb5152::t_38c7da3ff55645 10,16,26,33-34,36,38-39,43-47,53,60-62,64,67-69,73-74,77,84-86,88-89,92-95,97-99,103-107,109,112-117,119,122-123,132-133,139,142-146,150-155,157,159-161,163-165,167-168,172-173,175-176,211-223,227-229,235-236,242-243
+  s_ac81191cbb5152::t_fbb4b20e2ab1a0 1
+  s_ac81191cbb5152::t_f234a46c498624 32
+  s_ac81191cbb5152::t_9ab09a87b88cb3 40-41
+  s_ac81191cbb5152::t_e0bdd18fd9a5f3 50-51
+  s_ac81191cbb5152::t_61127601e687ad 63
+  s_ac81191cbb5152::t_38256d18be167f 75
+  s_ac81191cbb5152::t_3e16e869419ebc 87
+  s_ac81191cbb5152::t_36b8c9d7283c97 91
+  s_ac81191cbb5152::t_9d2977ab1d15cc 100-101
+  s_ac81191cbb5152::t_985b5babc12fa7 108
+  s_ac81191cbb5152::t_ae31c2159d9374 118
+  s_ac81191cbb5152::t_5083c950f4bee3 124
+  s_ac81191cbb5152::t_97dd61da24e841 166
+  s_ac81191cbb5152::t_3d8bba184a99e8 169
+  s_ac81191cbb5152::t_920fa55718b5b1 171
+  s_ac81191cbb5152::t_d22c372aeb3e82 234
+  s_ac81191cbb5152::t_18699da127d8cb 240
+tests/test_locust_phases.py
+  s_ac81191cbb5152::t_ea694d6287cb62 206-219
+scripts/probe_workers.py
+  s_ac81191cbb5152::t_73fd60af9e3fd8 25-32
+  s_ac81191cbb5152::t_dff917fb3f9893 42,45-57
+  s_ac81191cbb5152::t_276ed03e1ea94d 1-2,11-19
+  s_ac81191cbb5152::t_4e13e6273ffb52 3-10,20-24,33-37,39-41,43-44,58-62
+  s_ac81191cbb5152::t_9a8e8905800869 38
+notes/experiments/2026-12-04-fastid-readtimeout.md
+  s_ac81191cbb5152::t_3270432f0be60b 15-16
+  s_ac81191cbb5152::t_d0787eb108222c 1-14,17-30
+  s_ac81191cbb5152::t_b697b4f6c02883 31-32
+results/studies/2026-12-04/analyzed/resource_timeseries.csv
+  s_ac81191cbb5152::t_c7890370f1c4fe 5626-6255
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 5395-5625
+  s_ac81191cbb5152::t_de5278df9840b9 1-5394
+notes/adr/ADR-BENCH-0009-fastid-workers-on-local-benchmark.md
+  s_ac81191cbb5152::t_c4c308dbe004ce 1-32
+results/studies/2026-12-04/analyzed/manifest.json
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 4-32
+  s_ac81191cbb5152::t_c7890370f1c4fe 33-46
+  s_ac81191cbb5152::t_2a19414ef68a25 1-3,47-49
+results/studies/2026-12-04/analyzed/provenance.csv
+  s_ac81191cbb5152::t_c7890370f1c4fe 240-273
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 223-239
+  s_ac81191cbb5152::t_96bd01cda1d82b 1-222
+tests/test_comparison.py
+  s_ac81191cbb5152::t_8012f71da21853 117-118
+  s_ac81191cbb5152::t_47ff2dfdbdf510 115-116,120
+  s_ac81191cbb5152::t_2314a4093f6a9f 109,111,113-114
+  s_ac81191cbb5152::t_85b3beaca02369 119
+notes/benchmark/2026-12-04-methods.md
+  s_ac81191cbb5152::t_699c637bfa0aa7 1-117
+  s_ac81191cbb5152::t_43aab31e9be9bf 118-123
+tests/test_analyzer_study.py
+  s_ac81191cbb5152::t_38c7da3ff55645 7,14-17,20-24,26,31-37,40-48,62-71,73,75-85,88,90-94,96-104,106-109,111-113,115-118,121-126,128,131-133,138,140,149-151,162,285,289
+  s_ac81191cbb5152::t_be6c4418859317 212-241
+  s_ac81191cbb5152::t_050201a678a900 153-154,156-158,181
+  s_ac81191cbb5152::t_380ada6297ce9f 142-144,191-192,197-200,208
+  s_ac81191cbb5152::t_98064070fa0c41 286
+  s_ac81191cbb5152::t_fe9e4bd3ce204c 1-6,8-13,18-19,28-30,38-39,49-60,105,119-120,129,134,147,152,155,159-161,175,283-284,287-288,290
+  s_ac81191cbb5152::t_8ecff20766bfbf 193-196,203,206
+  s_ac81191cbb5152::t_9b05a5617f13b6 148
+  s_ac81191cbb5152::t_2ffea9c2e4969a 61,110,136-137,139,163-174
+  s_ac81191cbb5152::t_5ea3b5cde129f7 177,179,242-282
+  s_ac81191cbb5152::t_4aea1f0bbe6191 86,135,146
+  s_ac81191cbb5152::t_93b831e776696d 25
+  s_ac81191cbb5152::t_493317e0b61e00 27
+  s_ac81191cbb5152::t_794c48bdda6511 72
+  s_ac81191cbb5152::t_38c7a2355a08b7 74
+  s_ac81191cbb5152::t_7c45b3f1940c9a 87
+  s_ac81191cbb5152::t_ee713064104469 89
+  s_ac81191cbb5152::t_3146bf7cc23f6d 95
+  s_ac81191cbb5152::t_e48a5dba46f849 114
+  s_ac81191cbb5152::t_f317f3597531fb 127
+  s_ac81191cbb5152::t_48b166cf929c60 130
+  s_ac81191cbb5152::t_fa13e35a6ea688 141
+  s_ac81191cbb5152::t_3249905bc5a757 145
+  s_ac81191cbb5152::t_aa9d7d9313d46b 176
+  s_ac81191cbb5152::t_0bb868e27ebbf2 178
+  s_ac81191cbb5152::t_e6dd06714994b9 180
+  s_ac81191cbb5152::t_57e794bf6f397e 182-184,188-190
+  s_ac81191cbb5152::t_ddbac3c7a26ac5 201-202
+  s_ac81191cbb5152::t_a0cfe146290c51 204-205
+  s_ac81191cbb5152::t_13f1b76d33fb23 207
+  s_ac81191cbb5152::t_805c853d16e884 209-211
+  s_ac81191cbb5152::t_2bf5f5b49a0eff 185-187
+results/studies/2026-12-04/analyzed/coverage.csv
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 2-9,12
+  s_ac81191cbb5152::t_d92949fd1904c4 10
+  s_ac81191cbb5152::t_c7890370f1c4fe 11
+  s_ac81191cbb5152::t_b46aa629bef07b 1,13-14
+tests/test_metadata.py
+  s_ac81191cbb5152::t_b5972760e2477a 10-17,35,58-59
+  s_ac81191cbb5152::t_879d42a7d80ca0 1-9,18-34,36-57,60-63
+results/studies/2026-12-04/analyzed/resources.csv
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 2-123
+  s_ac81191cbb5152::t_c7890370f1c4fe 124-137
+  s_ac81191cbb5152::t_1837240bcb40ad 1
+scripts/monitor_tcp.py
+  s_ac81191cbb5152::t_78913b7b59620c 15-16
+  s_ac81191cbb5152::t_3eaa759dc50ca5 1-14,17-18
+tests/test_request_probe.py
+  s_ac81191cbb5152::t_88b4e1d137d73e 7,38,65,71
+  s_ac81191cbb5152::t_b2b2a7f1858581 1-6,8-37,39-40,48-52,59-64,66-70,72
+  s_ac81191cbb5152::t_856d8ba15d0367 41-47,53-58
+docker-compose.yml
+  s_ac81191cbb5152::t_00ec87aa64d47d 200,229,264,314
+  s_ac81191cbb5152::t_27e196eb0a8015 303
+scripts/request_probe.py
+  s_ac81191cbb5152::t_428ceadf308e83 2-10,12-38,43,48-61,70-81,87-100,110-112,114-118
+  s_ac81191cbb5152::t_88b4e1d137d73e 1,11,113
+  s_ac81191cbb5152::t_856d8ba15d0367 39-42,44-47,62-69,82-86,101-109
+results/studies/2026-12-04/analyzed/summary.csv
+  s_ac81191cbb5152::t_d92949fd1904c4 3-4
+  s_ac81191cbb5152::t_c7890370f1c4fe 5
+  s_ac81191cbb5152::t_e02f78917f19c3 1-2,6-8
+cpu_env/.env.cpu1
+  s_ac81191cbb5152::t_4dd764fed097ed 2
+REPORT.md
+  s_ac81191cbb5152::t_ed68509f8dff0d 1,3,5,7,9,11,13,15,17,19,21-31,33,35,37,39,41,43,45,47,49,51,53,55,57,59,61,63,65,67-71,73
+analyzer/main.py
+  s_ac81191cbb5152::t_38c7da3ff55645 10-12,15-17
+  s_ac81191cbb5152::t_f6a8f86397896d 1,3-4,6,9,13-14
+README.md
+  s_ac81191cbb5152::t_06b5b4371f40cd 252-256,260-262,264-270
+  s_ac81191cbb5152::t_9e1fd5e3d0459b 257-259,263
+  s_ac81191cbb5152::t_bd88e29641cb43 125-132
+fastid_benchmark/run.py
+  s_ac81191cbb5152::t_8a2aba6d59c714 272
+  s_ac81191cbb5152::t_47ff2dfdbdf510 58-60
+  s_ac81191cbb5152::t_428ceadf308e83 62-63
+  s_ac81191cbb5152::t_4c97e23758b5c6 495-507,535-539,710-711
+  s_ac81191cbb5152::t_d9c03d6a3b0657 273-278,612-614
+  s_ac81191cbb5152::t_0cb054acf06d64 256
+tests/test_update_study_manifest.py
+  s_ac81191cbb5152::t_d0606675c529f8 53
+  s_ac81191cbb5152::t_162d624af39430 2,6,33-44
+  s_ac81191cbb5152::t_869c6c651f79fc 1,3-5,7-32,45-52,54-81
+results/studies/2026-12-04/manifest.json
+  s_ac81191cbb5152::t_5c3c38d72378e3 26-27,30
+  s_ac81191cbb5152::t_205f66000aad7d 10,31
+  s_ac81191cbb5152::t_96786aa6d8fc05 12-18
+  s_ac81191cbb5152::t_5c34082c9e952c 9,20,22-25,33-46
+  s_ac81191cbb5152::t_eb44e903b112b9 1-3,5-6,47-49
+  s_ac81191cbb5152::t_36b6fc7eaa81b6 4,8,11,28-29,32
+  s_ac81191cbb5152::t_35e71b24d6e13c 7,19,21
+analyzer/study.py
+  s_ac81191cbb5152::t_1e771c0f4435f1 18-19,293-315,357,417,624-625
+  s_ac81191cbb5152::t_050201a678a900 495-497
+  s_ac81191cbb5152::t_91fa70bfcf41dc 586-604,614,631-632
+  s_ac81191cbb5152::t_8ecff20766bfbf 151,403-407,419-423,431-435,531-533,581,618-620
+  s_ac81191cbb5152::t_21cb32da9e04e0 2-10,13-17,20-31,33-34,47-60,62-64,80-81,83-91,93-94,104-111,113-126,128-130,135-141,145-146,153-156,158-160,162,169-172,178,187,212-217,219-222,224-229,232-235,242,251,258-265,267-268,270-278,280-281,316,325,332,339,341,360,362,365-367,437-439,455,457,463,466-472,485-487,500,502,504-506,527,535,541,543-544,546-550,556-561,570-571,573-574,605,646-650
+  s_ac81191cbb5152::t_38c7da3ff55645 12,32,35-44,46,61,65-77,79,82,95-101,103,131-132,134,142-143,147-150,152,157,161,163-165,167-168,173-177,179-183,185-186,188-208,210-211,218,223,230-231,237-238,240-241,243,245-246,248-250,252-257,266,269,279,290,317-324,333-334,336-338,340,342,347-356,358-359,361,363,368-369,374,376-402,408-416,418,424-428,430,436,440-441,443-448,451-454,456,458-462,464-465,473-481,483-484,489,503,507-523,525-526,528,530,534,536-539,542,551-555,562-566,568-569,572,575-580,582,584-585,606-609,611-613,615-617,621-623,626-627,629-630,633-636,641,643-645
+  s_ac81191cbb5152::t_b34611a69c2c09 328-331
+  s_ac81191cbb5152::t_a309380f6edef3 490-494
+  s_ac81191cbb5152::t_4c54af9cc1ccb9 1
+  s_ac81191cbb5152::t_165ac29a515eb1 11
+  s_ac81191cbb5152::t_be8259ede227b9 45
+  s_ac81191cbb5152::t_39540e37e58f7d 78
+  s_ac81191cbb5152::t_4160471eb817a4 92
+  s_ac81191cbb5152::t_6be1bc1292bdc4 102
+  s_ac81191cbb5152::t_fb7b0c2e0a9da6 112
+  s_ac81191cbb5152::t_e393d1c73f0ff1 127
+  s_ac81191cbb5152::t_ad1a51b40af702 133
+  s_ac81191cbb5152::t_e17986ea84dcad 144
+  s_ac81191cbb5152::t_5a912d1c7d62cf 166
+  s_ac81191cbb5152::t_c918630a6cc2d6 184
+  s_ac81191cbb5152::t_740839653365f5 209
+  s_ac81191cbb5152::t_4fa2fe12632260 236
+  s_ac81191cbb5152::t_b4f4842553ca2b 239
+  s_ac81191cbb5152::t_c43ecb92d86dbf 244
+  s_ac81191cbb5152::t_82afabaa4247d7 247
+  s_ac81191cbb5152::t_75c55b298d7faf 282-284,287-289
+  s_ac81191cbb5152::t_44aa5e582dcb0c 291-292
+  s_ac81191cbb5152::t_a41059f8428545 326-327
+  s_ac81191cbb5152::t_e686fb7fe4b66e 335
+  s_ac81191cbb5152::t_530933a5570431 343-346
+  s_ac81191cbb5152::t_ae4e29556ffe98 364
+  s_ac81191cbb5152::t_53c6a0169fe118 370-373
+  s_ac81191cbb5152::t_8c6450473fb2e7 375
+  s_ac81191cbb5152::t_2c689a28dfdfe5 429
+  s_ac81191cbb5152::t_f07afd03503c49 442
+  s_ac81191cbb5152::t_e8d1b1ca41f997 449-450
+  s_ac81191cbb5152::t_7ddba52b51c190 482
+  s_ac81191cbb5152::t_ddc1ecb8f2c273 488
+  s_ac81191cbb5152::t_bd58f3d0b02e55 498-499
+  s_ac81191cbb5152::t_9047e4e6848112 501
+  s_ac81191cbb5152::t_b087906b8246a3 524
+  s_ac81191cbb5152::t_1d36d85547b558 529
+  s_ac81191cbb5152::t_a1cfc2f3adbc6d 540
+  s_ac81191cbb5152::t_045be8357c9189 545
+  s_ac81191cbb5152::t_089ab0c4ec9922 567
+  s_ac81191cbb5152::t_2b79f750d8f032 583
+  s_ac81191cbb5152::t_d29cc1dcaeb524 610
+  s_ac81191cbb5152::t_e0a6ad9d92eb7c 628
+  s_ac81191cbb5152::t_4703fbfc7c511b 637-640
+  s_ac81191cbb5152::t_2a13870201067e 642
+  s_ac81191cbb5152::t_0a9f50593d4d53 285-286
+tests/test_probe_workers.py
+  s_ac81191cbb5152::t_074b36e50a1b12 1-33
+fastid_benchmark/test_token.py
+  s_ac81191cbb5152::t_2d7b352c900c64 61
+scripts/run-study.sh
+  s_ac81191cbb5152::t_ee54b853572573 1,3,10-13,19-20
+  s_ac81191cbb5152::t_0dec61ab2f6d8f 2,6,8,21-34
+  s_ac81191cbb5152::t_6e4b23ae7cc855 4-5,7,9,14-16,18
+  s_ac81191cbb5152::t_a99cdfe8486da5 17
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_edfcd27606c4a3 1-117
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_d4341122a4447d 1-117
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_b1be2ce9723a53 1-400
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_94ce1e31701a6f 1
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_05d0bdf6fa22c6 1-48
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_76c674d45196f9 1-21
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_a6c353c9b149f3 1
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_de1463cf684022 1-3
+results/runs/20261204T142841.880799Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_e2cccfc352f0bc 1-121
+results/runs/20261204T142841.880799Z/session.json
+  s_ac81191cbb5152::t_d29ac9871a08f4 1-135
+results/runs/20261204T142841.880799Z/status.json
+  s_ac81191cbb5152::t_b44437da4bfc64 1-6
+results/runs/20261204T142841.880799Z/trials.json
+  s_ac81191cbb5152::t_2f9d55ead19f72 1-19
+results/runs/20261204T144830.085599Z/session.json
+  s_ac81191cbb5152::t_7819d1c17e3359 1-135
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_ab73ae37d8d19a 1-117
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_f276717313676f 1-117
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_9f8ba23908ea83 1-400
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_f219ca9f915bdc 1
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_7ef366581b6248 1-47
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_6cc4782abc24e1 1-21
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_664cb8e15919ce 1
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_4bc2bef252e8c3 1-3
+results/runs/20261204T152742.471258Z/001_fastid_dbdirect_cpu4_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_dd0f8ede529456 1-121
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_912afdb558eeec 1-93
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_b73c8500c4828e 1-93
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_b4dd3fe8774180 1-400
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_d9477d9515cbc7 1
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_42bf7f92fc6671 1-44
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_9c0c152ac05f1c 1-24
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_b0e516bd6b17de 1
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_64eeb86c8a4a3c 1-3
+results/runs/20261204T152742.471258Z/002_keycloak_dbdirect_cpu4_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_c99e6b9e77de0a 1-121
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_9c7b839266484c 1-105
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_d21e083fb1b98e 1-105
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_4fd5b71789129d 1-397
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_538b0fb325ffeb 1
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_762f16f38e70cb 1-48
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_7f18af2d9a0db6 1-28
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_87c0a8e55163ae 1-4
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_34959fb2140016 1-3
+results/runs/20261204T152742.471258Z/003_authentik_dbdirect_cpu4_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_cff14a01c0ade1 1-121
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/deployment.json
+  s_ac81191cbb5152::t_2bb0ad877e0e8e 1-105
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/deployment_after.json
+  s_ac81191cbb5152::t_46a6fe5827f244 1-105
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_333b3bcc1172ec 1-396
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/phase.json
+  s_ac81191cbb5152::t_45c239733f42d8 1
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/resources.jsonl
+  s_ac81191cbb5152::t_b8f80a0850c8d2 1-48
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/token.json
+  s_ac81191cbb5152::t_e0e0bf88bba162 1-28
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/token_failures.csv
+  s_ac81191cbb5152::t_8788aeedf92c3f 1-4
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/token_stats.csv
+  s_ac81191cbb5152::t_de96aa1e0710aa 1-3
+results/runs/20261204T152742.471258Z/004_authentik_dbdirect_cpu4_saturation_split0.75_r2/token_stats_history.csv
+  s_ac81191cbb5152::t_56c2161c332d56 1-121
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/deployment.json
+  s_ac81191cbb5152::t_4cef6a59f021e1 1-93
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/deployment_after.json
+  s_ac81191cbb5152::t_38bdb6153a533e 1-93
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_339adecd05a84f 1-400
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/phase.json
+  s_ac81191cbb5152::t_acc866dbaa3388 1
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/resources.jsonl
+  s_ac81191cbb5152::t_e059fb36444d99 1-45
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/token.json
+  s_ac81191cbb5152::t_216acb4717f367 1-24
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/token_failures.csv
+  s_ac81191cbb5152::t_0ef04a5de17512 1
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/token_stats.csv
+  s_ac81191cbb5152::t_fc9af04e614c7e 1-3
+results/runs/20261204T152742.471258Z/005_keycloak_dbdirect_cpu4_saturation_split0.75_r2/token_stats_history.csv
+  s_ac81191cbb5152::t_0255bd571204dc 1-121
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/deployment.json
+  s_ac81191cbb5152::t_873c831414090c 1-117
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/deployment_after.json
+  s_ac81191cbb5152::t_b0eb31ee476827 1-117
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_cf6e5afa8bbe1a 1-400
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/phase.json
+  s_ac81191cbb5152::t_a82085ec0f7ca2 1
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/resources.jsonl
+  s_ac81191cbb5152::t_c02579251e7fb4 1-47
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/token.json
+  s_ac81191cbb5152::t_25ef3f8d38c0a4 1-21
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/token_failures.csv
+  s_ac81191cbb5152::t_fb8748746972fe 1
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/token_stats.csv
+  s_ac81191cbb5152::t_651ffc856dc07d 1-3
+results/runs/20261204T152742.471258Z/006_fastid_dbdirect_cpu4_saturation_split0.75_r2/token_stats_history.csv
+  s_ac81191cbb5152::t_71d4b5859939e5 1-121
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_02176351b63e8e 1-93
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_3e0fbcc641fa39 1-93
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_f063c8ad4e3aaf 1-400
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_985be86527472b 1
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_e9f28c7c76d045 1-42
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_e8c447cbe362ce 1-24
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_5ac3d589f17035 1
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_1d9b35491cde7e 1-3
+results/runs/20261204T152742.471258Z/007_keycloak_dbdirect_cpu8_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_72bdc51a45ed62 1-121
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_7a8da954d92e7b 1-105
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_0e17f17b83a0e2 1-105
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_fec1a7678c9952 1-400
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_3e319fd35bcc77 1
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_2939d74be96328 1-48
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_b2ecc6ee0c86ca 1-28
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_439ebe138fdd56 1-4
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_0e1e7fd5b6d8bf 1-3
+results/runs/20261204T152742.471258Z/008_authentik_dbdirect_cpu8_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_05dcb564933cd3 1-121
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_f8e76ee9c94515 1-117
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_8aa07384de2094 1-117
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_d37aeed93a81f3 1-399
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_9a34a6d82dd76a 1
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_76ed7dbcb2ecb7 1-42
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_b3389f2645f460 1-21
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_29d540a3c6663c 1
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_0fc435766a7a2a 1-3
+results/runs/20261204T152742.471258Z/009_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_8be053837402f9 1-121
+results/runs/20261204T152742.471258Z/session.json
+  s_ac81191cbb5152::t_7a77e6351ba91c 1-160
+results/runs/20261204T152742.471258Z/status.json
+  s_ac81191cbb5152::t_e2b22629e73a3e 1-6
+results/runs/20261204T152742.471258Z/trials.json
+  s_ac81191cbb5152::t_8a3c21cab530fa 1-163
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_d78aea806f4258 1-117
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_891cbeb4aa4da8 1-117
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_2d21fc837f29dc 1-399
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_bc520659959c3d 1
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_e4378892861be5 1-33
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_fd5ea66e97dd1c 1-21
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_0e1ffd14e4ac41 1-2
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_0b6d260b125dc6 1-3
+results/runs/20261204T160533.504749Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_ed57379ab6ba1f 1-119
+results/runs/20261204T160533.504749Z/session.json
+  s_ac81191cbb5152::t_90fdb923ea8d98 1-69
+results/runs/20261204T160533.504749Z/status.json
+  s_ac81191cbb5152::t_f932efc3caab4f 1-6
+results/runs/20261204T160533.504749Z/trials.json
+  s_ac81191cbb5152::t_7c4a709939b347 1-19
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_2f2de4c9a04fa5 1-117
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_8a5e17a2e51fd1 1-117
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_cf4f546295cc24 1-399
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_ecd8a6be473687 1
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_79cf15b8dcbede 1-45
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_ef2a88d9882a4c 1-21
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_f38db5cb6ad638 1
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_7e773e34aae1c3 1-3
+results/runs/20261204T161013.603079Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_d3e83ef2be055a 1-121
+results/runs/20261204T161013.603079Z/session.json
+  s_ac81191cbb5152::t_dab1a583448980 1-69
+results/runs/20261204T161013.603079Z/status.json
+  s_ac81191cbb5152::t_e3404f3df01464 1-4
+results/runs/20261204T161013.603079Z/trials.json
+  s_ac81191cbb5152::t_e53db8ee9eea2f 1-19
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_440615d86dc325 1-117
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_69a2862067bd9f 1-117
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_73b4df27fd96fb 1-400
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_377f99c4349907 1
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_20b825ebf2f90f 1-45
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_9e32a463496573 1-21
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_593a70de42b1b4 1
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_d9a7554d656310 1-3
+results/runs/20261204T161444.371848Z/001_fastid_dbdirect_cpu8_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_2df79997ad57ed 1-121
+results/runs/20261204T161444.371848Z/session.json
+  s_ac81191cbb5152::t_e7ddac79a3b573 1-69
+results/runs/20261204T161444.371848Z/status.json
+  s_ac81191cbb5152::t_b3bbe7d2d61e2e 1-4
+results/runs/20261204T161444.371848Z/trials.json
+  s_ac81191cbb5152::t_b023818bae122e 1-19
+results/studies/2026-12-04/analyzed/METHOD.md
+  s_ac81191cbb5152::t_147c9ef79f84c5 1-9
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_e5c039ba01b795 1-117
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_b7e5123de9a328 1-117
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_351195c5701f7a 1-400
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_e13d2d6c1bba84 1
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_baad6b90477562 1-48
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_e36f9e7ac685ae 1-21
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_a5ae9c13fc0af4 1
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_d84e3d7d6104b0 1-3
+results/runs/20261204T144830.085599Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_7d3693ddc8db96 1-121
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/deployment.json
+  s_ac81191cbb5152::t_b2ee1fafa2d099 1-93
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/deployment_after.json
+  s_ac81191cbb5152::t_b368008a8bd5aa 1-93
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_c92c5fe3b0b9d5 1-399
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/phase.json
+  s_ac81191cbb5152::t_6c2514a5a1b857 1
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/resources.jsonl
+  s_ac81191cbb5152::t_3300882a95c7a3 1-48
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/token.json
+  s_ac81191cbb5152::t_f0cc800c821c7c 1-24
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/token_failures.csv
+  s_ac81191cbb5152::t_9378a0a65593c8 1
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/token_stats.csv
+  s_ac81191cbb5152::t_7a167b73650a2c 1-3
+results/runs/20261204T144830.085599Z/005_keycloak_dbdirect_cpu1_saturation_split0.75_r2/token_stats_history.csv
+  s_ac81191cbb5152::t_10d560d9650519 1-121
+results/runs/20261204T144830.085599Z/006_fastid_dbdirect_cpu1_saturation_split0.75_r2/deployment.json
+  s_ac81191cbb5152::t_4c045ed6b44dc9 1-117
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/deployment_after.json
+  s_ac81191cbb5152::t_41bff9c8d79e72 1-93
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_f3df26a26d3b9a 1-400
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/phase.json
+  s_ac81191cbb5152::t_449bcab908db82 1
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/resources.jsonl
+  s_ac81191cbb5152::t_a02c05b2b6f56d 1-48
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/token_failures.csv
+  s_ac81191cbb5152::t_bb3c4e019aa777 1
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/token_stats.csv
+  s_ac81191cbb5152::t_b1c04c9d39ddae 1-3
+results/runs/20261204T144830.085599Z/007_keycloak_dbdirect_cpu1_saturation_split0.75_r3/token_stats_history.csv
+  s_ac81191cbb5152::t_af0d935c04b46d 1-121
+results/runs/20261204T144830.085599Z/008_authentik_dbdirect_cpu1_saturation_split0.75_r3/deployment.json
+  s_ac81191cbb5152::t_7077dcff530899 1-105
+results/runs/20261204T144830.085599Z/008_authentik_dbdirect_cpu1_saturation_split0.75_r3/token.json
+  s_ac81191cbb5152::t_36a44315df5d67 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f3550a67888120c629def4b18247d2814f050eb2",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_ac81191cbb5152": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e59-05dd-75a0-8caf-22b97e5106f6",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
