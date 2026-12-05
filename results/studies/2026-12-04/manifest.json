@@ -51,6 +51,13 @@
       "cohort": "hs256-direct-saturation-2000-uvloop",
       "include": true,
       "exclusion_reason": null
+    },
+    {
+      "session_path": "results/runs/20261204T174942.580041Z",
+      "role": "control",
+      "cohort": "single-form-validation",
+      "include": true,
+      "exclusion_reason": null
     }
   ]
 }

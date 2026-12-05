@@ -169,8 +169,8 @@ class StudyTests(unittest.TestCase):
         phase["warmup_failures"] = 1
         self.write(phase_path, phase)
         trials, summary, _, _ = self.run_study([measured, warmup])
-        self.assertTrue(trials["quality_flags"].str.contains("fastid_errors_rejected").all())
-        self.assertTrue(summary.empty)
+        self.assertTrue(trials["analysis_eligible"].all())
+        self.assertEqual(len(summary), 1)
         self.assertEqual(len(trials), 2)
 
     def test_fastid_main_rejects_worker_count_that_differs_from_cpu_quota(self):

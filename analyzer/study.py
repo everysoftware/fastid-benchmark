@@ -374,12 +374,6 @@ def read_trial(entry, session_path, session, status, info, directory, index):
         )
         if configured_workers is None or configured_workers != cpu:
             flags.append("fastid_workers_not_equal_cpu")
-    if (
-        system == "fastid"
-        and entry["role"] == "main"
-        and ((failures is not None and failures > 0) or (number(phase.get("warmup_failures")) or 0) > 0)
-    ):
-        flags.append("fastid_errors_rejected")
     row = {
         "session_path": entry["session_path"],
         "trial_path": str(base.relative_to(session_path.parent.parent.parent)),
@@ -497,7 +491,7 @@ def comparability(trials):
         # deliberately changed worker configuration must not invalidate clean
         # repeats made after that diagnostic.
         invalid_fastid_trial = group["quality_flags"].str.contains(
-            "fastid_errors_rejected|fastid_workers_not_equal_cpu", na=False
+            "fastid_workers_not_equal_cpu", na=False
         )
         comparable = group[~invalid_fastid_trial]
         for _, point in comparable.groupby("cpu", dropna=False):
@@ -645,8 +639,8 @@ def analyze(manifest_path, output, repo_root=None, *, plots=True):
         "summary.csv содержит только включённые прогоны без quality flags, отдельно по роли и когорте. "
         "CPU affinity и лимиты CPU/RAM каждого компонента сверяются before/after и между повторами "
         "одной точки system/CPU; ожидаемое изменение affinity между уровнями CPU допускается. "
-        "По правилу исследования FastID main с ошибками measured либо ramp/warmup исключается с "
-        "fastid_errors_rejected; ошибки Keycloak и Authentik остаются частью сравнения. "
+        "Ошибки measured и ramp/warmup сохраняются для всех систем; "
+        "наличие ошибок не исключает наблюдение автоматически. "
         "Неизвестные данные обозначаются NA. Отсутствующий token_after отмечен информационно в method_limitations: "
         "warmup_requests/warmup_failures включают ramp, если так записал runner. "
         "preflight и before-trial проверка не доказывают неизменность операции к концу измерения. "

@@ -1,0 +1,69 @@
+{
+  "docker": {
+    "cpus": 18,
+    "memory": 16816517120,
+    "version": "29.8.2"
+  },
+  "git_commit": "3870447e88a48817ab7d1aff194ba5912ccb6984",
+  "git_dirty": true,
+  "host": {
+    "cpus": 18,
+    "machine": "arm64",
+    "system": "Darwin"
+  },
+  "options": {
+    "cpus": [
+      1
+    ],
+    "database_mode": "direct",
+    "dry_run": false,
+    "duration": 60.0,
+    "locust_processes": 10,
+    "mode": "saturation",
+    "preflight_only": false,
+    "ramp": 100.0,
+    "repeats": 1,
+    "request_timeout": 10.0,
+    "require_fastid_zero_failures": true,
+    "seed": 20261111,
+    "signing_profile": "hs256",
+    "splits": [
+      0.75
+    ],
+    "systems": [
+      "fastid"
+    ],
+    "users": 2000,
+    "warmup": 120.0
+  },
+  "schedule": [
+    {
+      "cpu": 1,
+      "database_mode": "direct",
+      "mode": "saturation",
+      "repeat": 1,
+      "split": 0.75,
+      "system": "fastid"
+    }
+  ],
+  "signing_comparison": "hs256",
+  "source_sha256": {
+    "cpu_env/.env.cpu1": "214ff95e6ad072097b52fdef5ba2f4526be3a31d32e70b15c411bf7c404cd41e",
+    "cpu_env/.env.cpu16": "22c58c587e2cfbb8f8f54da90f1f2d131f141dd82f8d06c025f323509ce4d649",
+    "cpu_env/.env.cpu2": "7c6621ca2f925fb671138eeae3e53689081b3a6b1cc5d20abcaa4cd092c4e595",
+    "cpu_env/.env.cpu4": "3dac0e760be18ae73f398a0ea540da485994f02f61d987673216415057990e5a",
+    "cpu_env/.env.cpu8": "edab19172a56562e77d6b9e156a288548218e6fb5231ce56fd6bfb5ba60b1518",
+    "docker-compose.diagnostics.yml": "4376b2c2cdafb4caf63cf354f3a5d90c4594c8aa38fb37183beb999618c45402",
+    "docker-compose.session.yml": "5ad63975e0837c6d043d226b0ab71d64afcee4b649b54289e0641cd6b32fb839",
+    "docker-compose.yml": "7a12e3ea3fb1e1b3161adeddd7d4fc6323e8d10d099e9ace22b10cc0c1a770c2",
+    "fastid_benchmark/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fastid_benchmark/comparison.py": "3976e72a1d2bff003930532e20ee4cd2533311e777d9f8f030df34b54d4f463f",
+    "fastid_benchmark/config.py": "737a64e886d39a5a5f8e0a03f01731d9a4e737bc26b56d212d3dbf2dec4d8849",
+    "fastid_benchmark/provision.py": "2a3cd95e60d8a245786801bee2a8ee45b1baa892511dd72184762425c907afdb",
+    "fastid_benchmark/run.py": "aea23f769078456479aed0629591985d99c87afb0559425335bb800dcf96f41f",
+    "fastid_benchmark/test_token.py": "17d92f1ec5d73fda14535705cc2dbd1d8debbb7f83e5985ed9d0db1df3cce6e3",
+    "scripts/probe_workers.py": "291938cec774d027b77817d221d87b868e8ca1e62353e2a01fddeac38a74da08",
+    "scripts/request_probe.py": "ab65d8f5a1341e85e7a5d964615318a3a85e498f2da25dc64ef6bff3db6796a1",
+    "uv.lock": "2aaadfd167e9e2c2ccaa531f9e670d7278e65fe8b1e95af4634a81072f3c7d13"
+  }
+}

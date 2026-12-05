@@ -125,7 +125,9 @@ generator saturation remains visible.
 For benchmark runs, FastID always uses `workers = CPU quota`; the runner enforces
 this even if the shell exports a different `FASTID_GUNICORN_WORKERS`. CPU=1 with one
 worker recorded 304 `ReadTimeout` failures; CPU=8 with eight workers recorded 6
-warmup timeouts. Results from other worker counts are configuration diagnostics and
+warmup timeouts. All selected measurement windows had zero failures. Errors are retained
+symmetrically for every system; see REPORT.md for phase-specific reliability and resource results.
+Results from other worker counts are configuration diagnostics and
 are excluded from the comparison.
 
 `SIGNING_PROFILE=hs256` is the default and requires HS256 from all systems.
