@@ -1,0 +1,24 @@
+notes/benchmark/2026-12-05-finalization.md
+  s_ac81191cbb5152::t_b25f46e660e058 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "187ef1e58d5cf963ebfeb94f301d4da1fb629a66",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_ac81191cbb5152": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e59-05dd-75a0-8caf-22b97e5106f6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
