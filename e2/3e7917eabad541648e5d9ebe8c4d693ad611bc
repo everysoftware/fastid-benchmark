@@ -1,0 +1,26 @@
+notes/benchmark/2026-12-05-finalization.md
+  s_ac81191cbb5152::t_4877fabfe1c6f9 1-7
+notes/benchmark/2026-12-05-single-form-validation.patch
+  s_ac81191cbb5152::t_f1b756d477fed5 1-121
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e23e7917eabad541648e5d9ebe8c4d693ad611bc",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_ac81191cbb5152": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e59-05dd-75a0-8caf-22b97e5106f6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
