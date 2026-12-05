@@ -1,0 +1,19 @@
+[
+  {
+    "cpu": 8,
+    "database_mode": "direct",
+    "failures": 0,
+    "locust_processes": 10,
+    "mode": "saturation",
+    "outcome": "all_success",
+    "p95_ms": 450.0,
+    "quality_flags": [],
+    "repeat": 1,
+    "request_count": 368253,
+    "rps": 6111.048586867941,
+    "split": 0.75,
+    "successful_request_count": 368253,
+    "successful_rps": 6111.04858686794,
+    "system": "fastid"
+  }
+]

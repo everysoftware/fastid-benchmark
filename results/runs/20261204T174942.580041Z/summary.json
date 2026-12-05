@@ -1,0 +1,25 @@
+[
+  {
+    "cpu": 1,
+    "database_mode": "direct",
+    "failure_count": 0,
+    "mode": "saturation",
+    "p95_ms_median": 700.0,
+    "quality_flags": [],
+    "request_count": 222198,
+    "rps_max": 3684.0808097380423,
+    "rps_median": 3684.0808097380423,
+    "rps_min": 3684.0808097380423,
+    "rps_stdev": 0,
+    "split": 0.75,
+    "successful_request_count": 222198,
+    "successful_rps_max": 3684.0808097380423,
+    "successful_rps_median": 3684.0808097380423,
+    "successful_rps_min": 3684.0808097380423,
+    "successful_rps_stdev": 0,
+    "system": "fastid",
+    "trials": 1,
+    "trials_with_no_success": 0,
+    "zero_failures": true
+  }
+]

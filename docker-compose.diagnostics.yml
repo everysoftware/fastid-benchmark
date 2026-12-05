@@ -1,0 +1,9 @@
+# Optional instrumentation for diagnostic cohorts only.
+services:
+  fastid-server:
+    environment:
+      FASTID_GUNICORN_WORKER_CLASS: benchmark_probe_workers.ProfiledUvicornWorker
+      FASTID_PROFILE_DIR: /tmp/benchmark-profiles
+    volumes:
+      - ./scripts/probe_workers.py:/opt/fastid/benchmark_probe_workers.py:ro
+      - ./results/studies/2026-12-04/profiles:/tmp/benchmark-profiles

@@ -1,0 +1,4 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+POST,/token,CatchResponseError('HTTP 405'),32083,2026-12-04T15:57:07Z,2026-12-04T15:58:07Z
+POST,/token,CatchResponseError('Transport error: ReadTimeout'),1767,2026-12-04T15:57:08Z,2026-12-04T15:58:07Z
+POST,/token,CatchResponseError('HTTP 502'),859,2026-12-04T15:57:12Z,2026-12-04T15:58:05Z

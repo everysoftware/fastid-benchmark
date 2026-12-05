@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "study_id": "2026-12-04-m2m",
+  "protocol_path": "notes/benchmark/2026-12-04-methods.md",
+  "entries": [
+    {
+      "session_path": "results/runs/20261204T142841.880799Z",
+      "role": "control",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": false,
+      "exclusion_reason": "FastID при 2 workers получил 151 ReadTimeout в прогреве; диагностическая конфигурация"
+    },
+    {
+      "session_path": "results/runs/20261204T144354.911733Z",
+      "role": "main",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": true,
+      "exclusion_reason": null
+    },
+    {
+      "session_path": "results/runs/20261204T144830.085599Z",
+      "role": "main",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": true,
+      "exclusion_reason": null
+    },
+    {
+      "session_path": "results/runs/20261204T152742.471258Z",
+      "role": "main",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": true,
+      "exclusion_reason": null
+    },
+    {
+      "session_path": "results/runs/20261204T160533.504749Z",
+      "role": "control",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": false,
+      "exclusion_reason": "FastID при 16 workers получил 191 warmup и 86 measurement ReadTimeout; диагностический запуск"
+    },
+    {
+      "session_path": "results/runs/20261204T161013.603079Z",
+      "role": "main",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": true,
+      "exclusion_reason": null
+    },
+    {
+      "session_path": "results/runs/20261204T161444.371848Z",
+      "role": "main",
+      "cohort": "hs256-direct-saturation-2000-uvloop",
+      "include": true,
+      "exclusion_reason": null
+    },
+    {
+      "session_path": "results/runs/20261204T174942.580041Z",
+      "role": "control",
+      "cohort": "single-form-validation",
+      "include": true,
+      "exclusion_reason": null
+    }
+  ]
+}
