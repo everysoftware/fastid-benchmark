@@ -33,7 +33,7 @@ def plot_metric(trials, output, metric, ylabel, name):
         for (system, image), group in frame.groupby(["system", "images"], dropna=False):
             color = COLORS.get(system, "#666666")
             digest = hashlib.sha256(str(image).encode()).hexdigest()[:6]
-            label = f"{system} [{digest}]"
+            label = system if group["role"].eq("main").all() else f"{system} [{digest}]"
             med_x, med_y = [], []
             for cpu, points in group.groupby("cpu", dropna=False):
                 values = pd.to_numeric(points.get(metric, pd.Series(index=points.index, dtype=float)), errors="coerce")
@@ -71,10 +71,10 @@ def plot_metric(trials, output, metric, ylabel, name):
                 ax.plot(med_x, med_y, color=color, linewidth=1, label=label)
             else:
                 ax.plot([], [], color=color, marker="x", label=label + " (только флаги/NA)")
-        ax.set(title=" / ".join(map(str, scenario)), xlabel="Выделенная квота CPU IAM, ядра", ylabel=ylabel)
+        ax.set(title=f"{scenario[2]} клиентов · {scenario[3]} · PostgreSQL {scenario[4]}", xlabel="Выделенная квота CPU IAM, ядра", ylabel=ylabel)
         ax.grid(alpha=0.2)
         ax.legend(fontsize=8)
-    fig.suptitle("Точки — повторы; квадрат — медиана; диапазон — min/max; × — исключённый/неполный")
+    fig.suptitle("Точки — повторы; квадрат — медиана; диапазон — min/max; × — исключённый")
     save(fig, output, name)
 
 
@@ -207,6 +207,11 @@ def plot_throughput_latency(trials, output):
 
 
 def plot_study(trials, resources, series, repo_root, output):
+    # Report figures contain the benchmark comparison; diagnostic cohorts stay in the audit CSV.
+    trials = trials[trials["role"].eq("main")].copy()
+    paths = set(trials["trial_path"])
+    resources = resources[resources["trial_path"].isin(paths)].copy()
+    series = [sample for sample in series if sample["trial_path"] in paths]
     for metric, ylabel, name in (
         ("successful_rps", "Наблюдаемые successful requests/s", "throughput"),
         ("p50_ms", "p50 прогона, ms", "latency_p50"),
