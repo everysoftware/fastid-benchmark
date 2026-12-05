@@ -1,0 +1,30 @@
+analyzer/study_plots.py
+  s_ac81191cbb5152::t_efa693a1e3999a 36,74,77,210-213
+  s_ac81191cbb5152::t_b74ee4c71a7c7f 214
+REPORT.md
+  s_ac81191cbb5152::t_efa693a1e3999a 61
+  s_ac81191cbb5152::t_2de866b86b4b12 7,9,11,13,53,55
+notes/benchmark/2026-12-05-diagnostics.md
+  s_ac81191cbb5152::t_b009e955a2d819 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7480ed0844c521ce88b733215ce4a9bae7178674",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_ac81191cbb5152": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e59-05dd-75a0-8caf-22b97e5106f6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
