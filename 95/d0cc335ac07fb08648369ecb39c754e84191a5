@@ -1,0 +1,96 @@
+REPORT.md
+  s_9b13b5247be128::t_dc4bdc0b3dc931 44
+  s_9b13b5247be128::t_346a82b5235c8d 42
+  s_9b13b5247be128::t_07297869143b91 28,40,46
+  s_ac81191cbb5152::t_c5d3111c0c95e4 1,5,7,9,11,13,15,17,19,21,23,25,27,29-35,37,39,41,43,45,47,53-61,63,65,67,69,71,73,75,77,79,82,85
+results/studies/2026-12-04/analyzed/trials.csv
+  s_9b13b5247be128::t_b3ea9efbd65365 29
+  s_ac81191cbb5152::t_a9101b86ced522 11,36
+tests/test_analyzer_study.py
+  s_9b13b5247be128::t_0d1921c9d43048 172
+  s_ac81191cbb5152::t_f210871cea1e34 173
+results/studies/2026-12-04/manifest.json
+  s_9b13b5247be128::t_52fd2a7b2d5011 54-57
+  s_ac81191cbb5152::t_f791b6c3fe1f40 58-60
+results/studies/2026-12-04/analyzed/manifest.json
+  s_9b13b5247be128::t_82334a02eed1f6 54-57
+  s_ac81191cbb5152::t_1515e2702f2471 58-60
+results/studies/2026-12-04/analyzed/resource_timeseries.csv
+  s_9b13b5247be128::t_82334a02eed1f6 6592-6927
+results/studies/2026-12-04/analyzed/summary.csv
+  s_9b13b5247be128::t_b3ea9efbd65365 5
+  s_ac81191cbb5152::t_8d59b93f55f2c4 3,9
+README.md
+  s_ac81191cbb5152::t_1e9068400dccd3 128-130
+results/studies/2026-12-04/analyzed/provenance.csv
+  s_9b13b5247be128::t_82334a02eed1f6 291-307
+analyzer/study.py
+  s_ac81191cbb5152::t_ecd48893f8dacf 494,642-643
+notes/benchmark/2026-12-04-methods.md
+  s_ac81191cbb5152::t_c443987d77cf9d 121,124-128
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/deployment.json
+  s_ac81191cbb5152::t_05c62ca559c542 1-117
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/deployment_after.json
+  s_ac81191cbb5152::t_d992dd009149bb 1-117
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/including_warmup_stats_history.csv
+  s_ac81191cbb5152::t_2aca9524239fe9 1-400
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/phase.json
+  s_ac81191cbb5152::t_3a054f2c44161e 1
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/resources.jsonl
+  s_ac81191cbb5152::t_b79475a5707228 1-48
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token.json
+  s_ac81191cbb5152::t_9be5d37b2d8fc8 1-21
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_exceptions.csv
+  s_ac81191cbb5152::t_a4070a93c57226 1
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_failures.csv
+  s_ac81191cbb5152::t_f400e4be0608cd 1
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_stats.csv
+  s_ac81191cbb5152::t_25cd24075207f1 1-3
+results/runs/20261204T174942.580041Z/001_fastid_dbdirect_cpu1_saturation_split0.75_r1/token_stats_history.csv
+  s_ac81191cbb5152::t_2a9babeb690039 1-121
+results/runs/20261204T174942.580041Z/policy.json
+  s_ac81191cbb5152::t_3f7d16bbd36b21 1-27
+results/runs/20261204T174942.580041Z/session.json
+  s_ac81191cbb5152::t_b3e722bbb4d765 1-69
+results/runs/20261204T174942.580041Z/status.json
+  s_ac81191cbb5152::t_78f56d26008f7b 1-6
+results/runs/20261204T174942.580041Z/summary.json
+  s_ac81191cbb5152::t_ba4acff85849fd 1-25
+results/runs/20261204T174942.580041Z/trials.json
+  s_ac81191cbb5152::t_501f801d6a7075 1-19
+results/studies/2026-12-04/analyzed/METHOD.md
+  s_ac81191cbb5152::t_177c0a7cf4665e 9
+results/studies/2026-12-04/analyzed/coverage.csv
+  s_ac81191cbb5152::t_d55de17747247b 9,11,15
+results/studies/2026-12-04/analyzed/resources.csv
+  s_ac81191cbb5152::t_f006e7cd1ef319 145-151
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "95d0cc335ac07fb08648369ecb39c754e84191a5",
+  "prompts": {},
+  "humans": {
+    "h_529fe6ff27bd38": {
+      "author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  },
+  "sessions": {
+    "s_9b13b5247be128": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_dbdc7a4edffevG3kjk2AiMG7lY",
+        "model": "deepseek-v4.1-flash-free"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    },
+    "s_ac81191cbb5152": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a20e59-05dd-75a0-8caf-22b97e5106f6",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Ivan Stasevich <github@evsoft.dev>"
+    }
+  }
+}
